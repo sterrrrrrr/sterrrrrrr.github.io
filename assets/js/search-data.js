@@ -48,6 +48,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-pricing-pandora-s-boxes-revenue-maximization-in-sequential-information-acquisition-was-accepted-to-itcs-2027",
           title: 'Our paper Pricing Pandora’s Boxes: Revenue Maximization in Sequential Information Acquisition was accepted...',
           description: "",
+          section: "News",},{id: "news-my-paper-how-many-prices-suffice-pricing-in-multi-unit-combinatorial-prophet-inequalities-is-now-available-on-arxiv",
+          title: 'My paper How Many Prices Suffice? Pricing in Multi-Unit Combinatorial Prophet Inequalities is...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
