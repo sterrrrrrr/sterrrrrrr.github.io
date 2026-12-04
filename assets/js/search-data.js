@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-publications",
           title: "publications",
-          description: "Latest preprint first, followed by papers grouped by year.",
+          description: "Manuscripts and conference publications.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/publications/";
