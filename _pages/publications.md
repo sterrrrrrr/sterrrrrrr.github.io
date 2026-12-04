@@ -21,6 +21,6 @@ nav_order: 2
 
 <h2 class="bibliography">Conference Publications</h2>
 
-{% bibliography --group_by none --sort_by year --order descending --query @*[abbr!=Manuscript] %}
+{% bibliography --group_by none --query @*[abbr!=Manuscript] %}
 
 </div>
