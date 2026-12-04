@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: publications
-description: Papers and preprints, grouped by year.
+description: Latest preprint first, followed by papers grouped by year.
 nav: true
 nav_order: 2
 ---
@@ -15,6 +15,8 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+{% bibliography --group_by none --query @*[arxiv=2611.35365] %}
+
+{% bibliography --query @*[arxiv!=2611.35365] %}
 
 </div>

@@ -19,8 +19,8 @@ social: false # includes social icons at the bottom of the page
 
 announcements:
   enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: # leave blank to include all the news in the `_news` folder
+  scrollable: false
+  limit: 3 # show only the three most recent acceptance announcements
 ---
 
 I am a fourth-year Ph.D. student at The University of Texas at Austin, advised by [Prof. Shuchi Chawla](https://www.cs.utexas.edu/~shuchi/).
